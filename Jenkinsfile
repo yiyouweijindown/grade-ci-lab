@@ -1,17 +1,8 @@
 pipeline {
     agent any
-
-pipeline {
-    agent any
     environment {
         LAB_STAGE_DIR = 'C:\\grade-ci-staging'
     }
-    options {
-        timeout(time: 15, unit: 'MINUTES')
-    }
-    stages {
-        ...
-
     options {
         disableConcurrentBuilds()
         timeout(time: 15, unit: 'MINUTES')
