@@ -21,6 +21,12 @@ jobs:
       - name: Run npm test
         run: npm test
 
+      - name: Start server
+        run: |
+          npm start > server.log 2>&1 &
+          sleep 5
+          cat server.log
+
       - name: Run API tests
         if: always()
         run: npm run test:api
