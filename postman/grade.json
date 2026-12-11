@@ -1,9 +1,11 @@
 {
   "info": {
-    "_postman_id": "e38ec96c-e37b-4636-a0de-d7e75a9279f3",
+    "_postman_id": "57ba5be7-fd2c-4281-b222-f74108353b38",
     "name": "Grade API",
     "description": "Four starting requests. Add the 100-point boundary case in Postman.",
-    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "56197919",
+    "_collection_link": "https://go.postman.co/collection/56197919-57ba5be7-fd2c-4281-b222-f74108353b38?source=collection_link"
   },
   "item": [
     {
@@ -65,6 +67,15 @@
             "value": "application/json"
           }
         ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"score\":59}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
         "url": {
           "raw": "{{baseUrl}}/api/grade",
           "host": [
@@ -74,15 +85,6 @@
             "api",
             "grade"
           ]
-        },
-        "body": {
-          "mode": "raw",
-          "raw": "{\"score\":59}",
-          "options": {
-            "raw": {
-              "language": "json"
-            }
-          }
         }
       },
       "response": []
@@ -113,6 +115,15 @@
             "value": "application/json"
           }
         ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"score\":60}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
         "url": {
           "raw": "{{baseUrl}}/api/grade",
           "host": [
@@ -122,15 +133,6 @@
             "api",
             "grade"
           ]
-        },
-        "body": {
-          "mode": "raw",
-          "raw": "{\"score\":60}",
-          "options": {
-            "raw": {
-              "language": "json"
-            }
-          }
         }
       },
       "response": []
@@ -161,6 +163,15 @@
             "value": "application/json"
           }
         ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"score\":101}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
         "url": {
           "raw": "{{baseUrl}}/api/grade",
           "host": [
@@ -170,15 +181,6 @@
             "api",
             "grade"
           ]
-        },
-        "body": {
-          "mode": "raw",
-          "raw": "{\"score\":101}",
-          "options": {
-            "raw": {
-              "language": "json"
-            }
-          }
         }
       },
       "response": []
@@ -189,15 +191,19 @@
         {
           "listen": "test",
           "script": {
-            "type": "text/javascript",
             "exec": [
               "pm.test(\"HTTP 200\", function () {",
               "    pm.response.to.have.status(200);",
               "});",
               "pm.test(\"100 is passing\", function () {",
-              "    pm.expect(pm.response.json()).to.deep.equal({ score: 100, passed: true });",
+              "    pm.expect(pm.response.json()).to.deep.equal({",
+              "        score: 100, passed: true",
+              "    });",
               "});"
-            ]
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
           }
         }
       ],
@@ -209,6 +215,15 @@
             "value": "application/json"
           }
         ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"score\":100}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
         "url": {
           "raw": "{{baseUrl}}/api/grade",
           "host": [
@@ -218,15 +233,6 @@
             "api",
             "grade"
           ]
-        },
-        "body": {
-          "mode": "raw",
-          "raw": "{\"score\":100}",
-          "options": {
-            "raw": {
-              "language": "json"
-            }
-          }
         }
       },
       "response": []
